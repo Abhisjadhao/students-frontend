@@ -1,0 +1,38 @@
+{
+  "nav": {
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "students": "Students",
+    "addStudent": "Add Student",
+    "courses": "Courses",
+    "attendance": "Attendance",
+    "marks": "Marks",
+    "profile": "Student Profile",
+    "teachers": "Teachers",
+    "timetable": "Timetable",
+    "announcements": "Announcements",
+    "assignments": "Assignments",
+    "notifications": "Notifications",
+    "messaging": "Messaging",
+    "feeManagement": "Fee Management"
+  },
+  "auth": {
+    "loginPage": "Login Page",
+    "registerPage": "Register Page",
+    "enterEmail": "Enter Email",
+    "enterPassword": "Enter Password",
+    "enterName": "Enter Name",
+    "loginButton": "Login",
+    "registerButton": "Register",
+    "invalidLogin": "Invalid Login",
+    "registerSuccess": "User Registered Successfully",
+    "backToLogin": "Back to Login"
+  },
+  "language": {
+    "label": "Language",
+    "english": "English",
+    "hindi": "Hindi",
+    "spanish": "Spanish"
+  }
+}

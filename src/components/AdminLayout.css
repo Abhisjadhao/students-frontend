@@ -1,0 +1,15 @@
+/* AdminLayout sidebar + content spacing */
+.admin-layout-root {
+  position: relative;
+  min-height: 100vh;
+}
+
+.admin-layout-sidebar {
+  z-index: 20;
+}
+
+.admin-layout-content {
+  margin-left: 220px;
+  margin-top: 20px;
+  padding: 20px;
+}

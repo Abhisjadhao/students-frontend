@@ -1,0 +1,26 @@
+/* Sidebar styles */
+.sidebar-root {
+  width: 200px;
+  height: 100vh;
+  background: #222;
+  position: fixed;
+  top: 50px;
+  left: 0;
+  padding: 20px;
+  color: white;
+  z-index: 10;
+}
+
+.sidebar-root h3 {
+  margin-top: 0;
+}
+
+.sidebar-link {
+  color: white;
+  text-decoration: none;
+  display: block;
+  margin: 10px 0;
+}
+.sidebar-link:hover {
+  text-decoration: underline;
+}

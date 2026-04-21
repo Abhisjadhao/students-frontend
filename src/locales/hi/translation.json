@@ -1,0 +1,38 @@
+{
+  "nav": {
+    "login": "लॉगिन",
+    "register": "रजिस्टर",
+    "dashboard": "डैशबोर्ड",
+    "students": "छात्र",
+    "addStudent": "छात्र जोड़ें",
+    "courses": "कोर्स",
+    "attendance": "हाजिरी",
+    "marks": "अंक",
+    "profile": "छात्र प्रोफ़ाइल",
+    "teachers": "शिक्षक",
+    "timetable": "समय सारणी",
+    "announcements": "घोषणाएँ",
+    "assignments": "असाइनमेंट",
+    "notifications": "सूचनाएँ",
+    "messaging": "संदेश",
+    "feeManagement": "शुल्क प्रबंधन"
+  },
+  "auth": {
+    "loginPage": "लॉगिन पेज",
+    "registerPage": "रजिस्टर पेज",
+    "enterEmail": "ईमेल दर्ज करें",
+    "enterPassword": "पासवर्ड दर्ज करें",
+    "enterName": "नाम दर्ज करें",
+    "loginButton": "लॉगिन",
+    "registerButton": "रजिस्टर",
+    "invalidLogin": "अमान्य लॉगिन",
+    "registerSuccess": "उपयोगकर्ता सफलतापूर्वक पंजीकृत हुआ",
+    "backToLogin": "लॉगिन पर वापस जाएं"
+  },
+  "language": {
+    "label": "भाषा",
+    "english": "अंग्रेज़ी",
+    "hindi": "हिन्दी",
+    "spanish": "स्पेनिश"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "nav": {
+    "login": "Iniciar sesión",
+    "register": "Registrar",
+    "dashboard": "Panel",
+    "students": "Estudiantes",
+    "addStudent": "Agregar estudiante",
+    "courses": "Cursos",
+    "attendance": "Asistencia",
+    "marks": "Calificaciones",
+    "profile": "Perfil del estudiante",
+    "teachers": "Profesores",
+    "timetable": "Horario",
+    "announcements": "Anuncios",
+    "assignments": "Tareas",
+    "notifications": "Notificaciones",
+    "messaging": "Mensajería",
+    "feeManagement": "Gestión de pagos"
+  },
+  "auth": {
+    "loginPage": "Página de inicio de sesión",
+    "registerPage": "Página de registro",
+    "enterEmail": "Ingrese correo electrónico",
+    "enterPassword": "Ingrese contraseña",
+    "enterName": "Ingrese nombre",
+    "loginButton": "Iniciar sesión",
+    "registerButton": "Registrar",
+    "invalidLogin": "Inicio de sesión inválido",
+    "registerSuccess": "Usuario registrado con éxito",
+    "backToLogin": "Volver al inicio de sesión"
+  },
+  "language": {
+    "label": "Idioma",
+    "english": "Inglés",
+    "hindi": "Hindi",
+    "spanish": "Español"
+  }
+}

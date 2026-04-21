@@ -1,0 +1,115 @@
+/* Center the container */
+.container {
+  text-align: center;
+  margin-top: 100px;
+  font-family: Arial, sans-serif;
+}
+
+/* Headings */
+h1, h2 {
+  color: #2c3e50;
+}
+
+/* Inputs */
+input {
+  padding: 10px;
+  width: 250px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+/* Links */
+a {
+  color: #3498db;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+body {
+  background-color: lightyellow;
+}
+
+/* Login page background with students image.
+   Place a students image at public/images/students-bg.jpg
+   or use an external URL like: url('https://images.unsplash.com/...') */
+.login-background {
+  /* background-image: url('./images/login-photo.jpg'); */
+  background-color: lightblue; /* Temporary solid color */
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.87);
+  padding: 36px 40px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  max-width: 380px;
+  width: 90%;
+}
+
+/* Tweak inputs inside the card for better spacing */
+.login-card input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.login-card h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+/* Register page background */
+.register-background {
+  /* background-image: url('./images/register-photo.jpg'); */
+  background-color: lightgreen; /* Fallback color */
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.register-card {
+  background: rgba(255, 255, 255, 0.87);
+  padding: 36px 40px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  max-width: 380px;
+  width: 90%;
+}
+
+/* Tweak inputs inside the card for better spacing */
+.register-card input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.register-card h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
